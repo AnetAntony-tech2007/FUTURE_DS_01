@@ -54,20 +54,30 @@ The following values are from the unfiltered dashboard:
 ## Business Insights and Recommendations
 
 ### Business Insights
-- The dashboard provides an overview of total sales, profit, orders, and quantity.
-- The Top 10 Products visual helps identify products contributing the highest sales.
-- Regional sales comparisons help understand how sales are distributed across regions.
-- Profit by Category supports comparison of profitability across product categories.
-- The Monthly Sales Trend helps observe changes in sales over time.
-- Segment and shipping-mode visuals provide additional perspectives on business performance.
 
-### Recommendations
-- Monitor the performance of top-selling products and maintain suitable stock levels.
-- Review regional sales performance to identify opportunities for improvement.
-- Evaluate category-wise profitability before planning promotions.
-- Monitor monthly sales trends to support future sales planning.
-- Review customer segment and shipping-mode performance to improve business decisions.
+1. **Overall Performance:** The business generated total sales of **2.30M** and total profit of **286.40K**, with approximately **5K orders** and **38K units** sold.
 
+2. **Category Performance:** Technology recorded the highest profit at **145.5K**, followed by Office Supplies at **122.5K**. Furniture contributed **18.5K**.
+
+3. **Top-Selling Product:** Canon imageCLASS 2200 Advanced Copier ranked first among the top 10 products, generating approximately **61.6K in sales**.
+
+4. **Regional Performance:** The West region recorded the highest sales, followed by East, Central and South.
+
+5. **Customer Segment Analysis:** Consumer customers contributed the largest share of sales at **50.56%**, followed by Corporate at **30.74%** and Home Office at **18.7%**.
+
+6. **Shipping Mode Analysis:** Standard Class generated the highest sales at approximately **1.4M**, making it the leading shipping mode.
+
+7. **Monthly Sales Trend:** Sales fluctuated between 2014 and 2017, with noticeable monthly peaks and variations over the period.
+
+### Business Recommendations
+
+- Continue investing in high-performing product categories, particularly Technology.
+- Study the sales performance of Furniture and identify opportunities to improve its profitability.
+- Maintain the availability of popular products to support customer demand.
+- Analyse the West and East regions to understand factors contributing to their stronger sales.
+- Develop targeted marketing strategies for Corporate and Home Office customers to increase their contribution.
+- Review shipping costs and service efficiency while maintaining the popularity of Standard Class delivery.
+- Monitor monthly sales trends to support better inventory planning and sales forecasting.
 
 ## Conclusion
 This project provided practical experience in business analytics and data visualisation using Power BI. The interactive dashboard makes it easier to explore sales performance across different business dimensions.

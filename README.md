@@ -51,6 +51,23 @@ The following values are from the unfiltered dashboard:
 - Power BI Dashboard (.pbix)
 - Dashboard Export (.pdf)
 - Project Documentation (.docx)
+## Business Insights and Recommendations
+
+### Business Insights
+- The dashboard provides an overview of total sales, profit, orders, and quantity.
+- The Top 10 Products visual helps identify products contributing the highest sales.
+- Regional sales comparisons help understand how sales are distributed across regions.
+- Profit by Category supports comparison of profitability across product categories.
+- The Monthly Sales Trend helps observe changes in sales over time.
+- Segment and shipping-mode visuals provide additional perspectives on business performance.
+
+### Recommendations
+- Monitor the performance of top-selling products and maintain suitable stock levels.
+- Review regional sales performance to identify opportunities for improvement.
+- Evaluate category-wise profitability before planning promotions.
+- Monitor monthly sales trends to support future sales planning.
+- Review customer segment and shipping-mode performance to improve business decisions.
+
 
 ## Conclusion
 This project provided practical experience in business analytics and data visualisation using Power BI. The interactive dashboard makes it easier to explore sales performance across different business dimensions.
